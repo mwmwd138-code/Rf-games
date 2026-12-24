@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="RF Games - مكتبتك لألعاب الويب">
+  <title>RF Games | عالم الألعاب</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="RF Games الرئيسية">
+      <span class="brand-mark">RF</span>
+      <span><b>RF GAMES</b><small>PLAY • DISCOVER • ENJOY</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+    <nav id="nav">
+      <a href="#home">الرئيسية</a>
+      <a href="#games">الألعاب</a>
+      <a href="#about">حول الموقع</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><i></i> مرحباً بك في عالم RF</span>
+        <h1>اللعب يبدأ <span>من هنا.</span></h1>
+        <p>اكتشف ألعاباً ممتعة، العب مباشرة من المتصفح، واستمتع بتجربة بسيطة وسريعة على الهاتف والكمبيوتر.</p>
+        <a class="primary-btn" href="#games">اكتشف الألعاب <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="gamepad">🎮</div><span class="float f1">✦</span><span class="float f2">＋</span><span class="float f3">◆</span>
+      </div>
+      <div class="hero-bottom"><span>RF GAMES</span><span>YOUR NEXT GAME IS HERE</span></div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div><span class="eyebrow">مكتبة الألعاب</span><h2>اختر لعبتك</h2></div>
+        <span class="count" id="gameCount">0 ألعاب</span>
+      </div>
+      <div class="toolbar">
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث عن لعبة..."></label>
+        <span class="filter-label">كل الألعاب</span>
+      </div>
+      <div class="games-grid" id="gamesGrid">
+        <div class="empty-state">
+          <div class="empty-icon">🕹️</div>
+          <h3>مكتبتك جاهزة!</h3>
+          <p>لم تتم إضافة ألعاب بعد. ارفع مجلد كل لعبة داخل المستودع، ثم أضف بطاقتها في ملف <b>script.js</b>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-icon">RF</div>
+      <div><span class="eyebrow">منصة ألعاب مستقلة</span><h2>كل ألعابك في مكان واحد.</h2>
+      <p>RF Games منصة بسيطة لعرض وتشغيل ألعاب الويب. الموقع قابل للتطوير وإضافة ألعاب جديدة في أي وقت.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="./">RF GAMES</a><span>© <span id="year"></span> RF Games. جميع الحقوق محفوظة.</span><a href="#home">العودة للأعلى ↑</a></footer>
+  <script src="./script.js"></script>
+</body>
+</html>
