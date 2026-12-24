@@ -1,1 +1,0 @@
-document.querySelectorAll('a[href="#"]').forEach(link=>link.addEventListener('click',e=>{if(link.classList.contains('brand'))return;e.preventDefault();alert('Add your game URL to this button in index.html.');}));
