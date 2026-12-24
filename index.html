@@ -1,64 +1,126 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RF Games — discover and play exciting games made for everyone.">
+  <meta name="description" content="RF Games — discover and play exciting games.">
   <meta name="theme-color" content="#080d18">
   <title>RF Games | Play Beyond Limits</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .language-btn{cursor:pointer;background:#111d30;border:1px solid #4b7190;color:#c8eaff;border-radius:6px;padding:10px 13px;font:700 11px Inter,Arial,sans-serif;transition:.2s}
+    .language-btn:hover{border-color:#58caff;color:#fff;box-shadow:0 0 18px #36baff22}
+    .topbar{gap:16px}.topbar nav{margin-left:auto;margin-right:25px}
+    html[dir="rtl"] body{font-family:Cairo,Arial,sans-serif}
+    html[dir="rtl"] .topbar{direction:rtl}
+    html[dir="rtl"] .topbar nav{margin-left:0;margin-right:auto}
+    html[dir="rtl"] .header-btn span{margin-left:0;margin-right:9px}
+    html[dir="rtl"] .hero{direction:rtl}
+    html[dir="rtl"] .hero h1{font-family:Cairo,Arial,sans-serif;letter-spacing:0;line-height:1.2}
+    html[dir="rtl"] .live-dot{margin-right:0;margin-left:9px}
+    html[dir="rtl"] .hero-actions{direction:rtl}
+    html[dir="rtl"] .primary-btn span{margin-left:0;margin-right:18px}
+    html[dir="rtl"] .scroll-note{left:auto;right:28px;direction:rtl}
+    html[dir="rtl"] .section-heading{direction:rtl}
+    html[dir="rtl"] .game-info{direction:rtl;text-align:right}
+    html[dir="rtl"] .game-tag{left:auto;right:14px}
+    html[dir="rtl"] .about-section{direction:rtl;text-align:right}
+    html[dir="rtl"] footer{direction:rtl}
+    html[dir="rtl"] .game-info h3,html[dir="rtl"] .game-info p{font-family:Cairo,Arial,sans-serif}
+    @media(max-width:760px){.topbar{gap:8px}.topbar nav{display:none}.language-btn{padding:9px 10px}.header-btn{margin-left:auto}html[dir="rtl"] .header-btn{margin-left:0;margin-right:auto}}
+  </style>
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="topbar">
     <a class="brand" href="#"><span class="brand-mark">RF</span><span>RF <b>GAMES</b></span></a>
-    <nav><a href="#home">Home</a><a href="#games">Games</a><a href="#about">About</a></nav>
-    <a class="header-btn" href="#games">Explore games <span>↗</span></a>
+    <nav>
+      <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="#games" data-en="Games" data-ar="الألعاب">Games</a>
+      <a href="#about" data-en="About" data-ar="من نحن">About</a>
+    </nav>
+    <button class="language-btn" id="languageToggle" type="button" aria-label="Switch language">العربية</button>
+    <a class="header-btn" href="#games"><span data-en="Explore games" data-ar="اكتشف الألعاب">Explore games</span> <span>↗</span></a>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT ADVENTURE STARTS HERE</div>
-        <h1>PLAY<br><span>BEYOND</span><br>LIMITS<span class="period">.</span></h1>
-        <p class="intro">Welcome to RF Games — a home for unique games, new adventures, and unforgettable moments.</p>
-        <div class="hero-actions"><a class="primary-btn" href="#games">Discover games <span>→</span></a><a class="text-btn" href="#about">Learn more</a></div>
+        <div class="eyebrow"><span class="live-dot"></span><span data-en="YOUR NEXT ADVENTURE STARTS HERE" data-ar="مغامرتك القادمة تبدأ من هنا">YOUR NEXT ADVENTURE STARTS HERE</span></div>
+        <h1 data-en-html="PLAY<br><span>BEYOND</span><br>LIMITS<span class='period'>.</span>" data-ar-html="العب<br><span>بلا</span><br>حدود<span class='period'>.</span>">PLAY<br><span>BEYOND</span><br>LIMITS<span class="period">.</span></h1>
+        <p class="intro" data-en="Welcome to RF Games — a home for unique games, new adventures, and unforgettable moments." data-ar="مرحباً بك في RF Games — عالم يجمع الألعاب المميزة والمغامرات الجديدة واللحظات التي لا تُنسى.">Welcome to RF Games — a home for unique games, new adventures, and unforgettable moments.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#games"><span data-en="Discover games" data-ar="اكتشف الألعاب">Discover games</span> <span>→</span></a><a class="text-btn" href="#about" data-en="Learn more" data-ar="اعرف المزيد">Learn more</a></div>
       </div>
-      <div class="hero-art" aria-label="Abstract gaming artwork">
+      <div class="hero-art" aria-label="RF Games artwork">
         <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
         <div class="core"><div class="core-inner">RF<span>GAMES</span></div></div>
-        <div class="float-card card-top"> <span class="tiny-icon">✦</span> NEW WORLDS</div>
-        <div class="float-card card-bottom"><span class="equalizer">▂ ▅ ▃ ▇</span> READY TO PLAY</div>
+        <div class="float-card card-top"><span class="tiny-icon">✦</span><span data-en="NEW WORLDS" data-ar="عوالم جديدة">NEW WORLDS</span></div>
+        <div class="float-card card-bottom"><span class="equalizer">▂ ▅ ▃ ▇</span><span data-en="READY TO PLAY" data-ar="مستعد للعب">READY TO PLAY</span></div>
         <div class="spark spark-one">✧</div><div class="spark spark-two">+</div>
       </div>
-      <div class="scroll-note"><span></span> SCROLL TO EXPLORE</div>
+      <div class="scroll-note"><span></span><span data-en="SCROLL TO EXPLORE" data-ar="مرّر لاكتشاف المزيد">SCROLL TO EXPLORE</span></div>
     </section>
 
     <section class="games-section" id="games">
-      <div class="section-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>OUR <span>GAMES</span></h2></div><p>Choose your next adventure.<br>More games coming soon.</p></div>
-      <div class="game-grid">
+      <div class="section-heading">
+        <div><div class="eyebrow" data-en="THE COLLECTION" data-ar="مجموعتنا">THE COLLECTION</div><h2><span data-en="OUR" data-ar="ألعابنا">OUR</span> <span data-en="GAMES" data-ar="المميزة">GAMES</span></h2></div>
+        <p data-en="Play our latest release.<br>More games coming soon." data-ar="جرّب أحدث ألعابنا.<br>المزيد من الألعاب قريباً.">Play our latest release.<br>More games coming soon.</p>
+      </div>
+      <div class="game-grid" style="grid-template-columns:minmax(0,420px)">
         <article class="game-card featured">
-          <div class="game-visual truck-visual"><div class="visual-glow"></div><div class="road"></div><div class="truck">🚛</div><span class="game-tag">SIMULATION</span></div>
-          <div class="game-info"><div><h3>RF Truck Simulator</h3><p>Take the wheel. Own the road.</p></div><a class="play-btn" href="#" aria-label="Add RF Truck Simulator game link">↗</a></div>
-        </article>
-        <article class="game-card">
-          <div class="game-visual farm-visual"><div class="sun"></div><div class="field-lines"></div><div class="farm-emoji">🌾</div><span class="game-tag">FARMING</span></div>
-          <div class="game-info"><div><h3>RF Farm</h3><p>Build your dream farm.</p></div><a class="play-btn" href="#" aria-label="Add RF Farm game link">↗</a></div>
-        </article>
-        <article class="game-card coming">
-          <div class="game-visual mystery-visual"><div class="question">?</div><span class="game-tag">COMING SOON</span></div>
-          <div class="game-info"><div><h3>Next Adventure</h3><p>A new world is on its way.</p></div><span class="soon">SOON</span></div>
+          <a href="./barra-alsalfa/" aria-label="Play برا السالفة">
+            <div class="game-visual mystery-visual"><div class="question">؟</div><span class="game-tag" data-en="PARTY GAME" data-ar="لعبة جماعية">PARTY GAME</span></div>
+          </a>
+          <div class="game-info">
+            <div><h3 data-en="برا السالفة" data-ar="برا السالفة">برا السالفة</h3><p data-en="A group game: find the undercover player and guess the secret word!" data-ar="لعبة جماعية: اكتشف المتخفي وحاول معرفة الكلمة السرية!">A group game: find the undercover player and guess the secret word!</p></div>
+            <a class="play-btn" href="./barra-alsalfa/" aria-label="Play برا السالفة">↗</a>
+          </div>
         </article>
       </div>
-      <p class="edit-hint">Game buttons are placeholders — add your game URLs in <code>index.html</code>.</p>
     </section>
 
-    <section class="about-section" id="about"><div class="about-symbol">RF<span>®</span></div><div><div class="eyebrow">WHO WE ARE</div><h2>BUILT FOR<br><span>PLAYERS.</span></h2><p>RF Games is an independent gaming space focused on bringing creative ideas to life. Explore our games and be part of the journey.</p></div></section>
+    <section class="about-section" id="about">
+      <div class="about-symbol">RF<span>®</span></div>
+      <div><div class="eyebrow" data-en="WHO WE ARE" data-ar="من نحن">WHO WE ARE</div>
+        <h2 data-en-html="BUILT FOR<br><span>PLAYERS.</span>" data-ar-html="صُنع<br><span>للاعبين.</span>">BUILT FOR<br><span>PLAYERS.</span></h2>
+        <p data-en="RF Games is an independent gaming space focused on bringing creative ideas to life. Explore our games and be part of the journey." data-ar="RF Games منصة ألعاب مستقلة تهدف إلى تحويل الأفكار الإبداعية إلى تجارب ممتعة. اكتشف ألعابنا وكن جزءاً من الرحلة.">RF Games is an independent gaming space focused on bringing creative ideas to life. Explore our games and be part of the journey.</p>
+      </div>
+    </section>
   </main>
-  <footer><a class="brand" href="#"><span class="brand-mark">RF</span><span>RF <b>GAMES</b></span></a><span>© 2026 RF Games. All rights reserved.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <footer><a class="brand" href="#"><span class="brand-mark">RF</span><span>RF <b>GAMES</b></span></a><span>© 2026 RF Games. All rights reserved.</span><a href="#home" data-en="BACK TO TOP ↑" data-ar="العودة للأعلى ↑">BACK TO TOP ↑</a></footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const button = document.getElementById('languageToggle');
+      const elements = document.querySelectorAll('[data-en], [data-en-html]');
+      function setLanguage(lang) {
+        const arabic = lang === 'ar';
+        root.lang = lang;
+        root.dir = arabic ? 'rtl' : 'ltr';
+        document.title = arabic ? 'RF Games | عالم الألعاب' : 'RF Games | Play Beyond Limits';
+        elements.forEach(el => {
+          if (arabic) {
+            if (el.hasAttribute('data-ar-html')) el.innerHTML = el.getAttribute('data-ar-html');
+            else if (el.hasAttribute('data-ar')) el.innerHTML = el.getAttribute('data-ar');
+          } else {
+            if (el.hasAttribute('data-en-html')) el.innerHTML = el.getAttribute('data-en-html');
+            else if (el.hasAttribute('data-en')) el.innerHTML = el.getAttribute('data-en');
+          }
+        });
+        button.textContent = arabic ? 'English' : 'العربية';
+        button.setAttribute('aria-label', arabic ? 'Switch to English' : 'التبديل إلى العربية');
+        try { localStorage.setItem('rf-games-language', lang); } catch(e) {}
+      }
+      let initial = 'en';
+      try { initial = localStorage.getItem('rf-games-language') || 'en'; } catch(e) {}
+      setLanguage(initial);
+      button.addEventListener('click', () => setLanguage(root.lang === 'ar' ? 'en' : 'ar'));
+    })();
+  </script>
   <script src="script.js"></script>
 </body>
 </html>

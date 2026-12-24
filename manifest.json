@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "برا السالفة",
+  "short_name": "برا السالفة",
+  "description": "لعبة برا السالفة الجماعية",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "theme_color": "#6002ef",
+  "background_color": "#6002ef"
+}
